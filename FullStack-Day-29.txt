@@ -1,0 +1,48 @@
+Day 29:
+===========
+
+1) Inner Classes / Nested Classes
+=======================================
+An inner (nested) class is a class defined inside another class.
+It is used when one class is closely related to another and should not exist independently.
+Inner classes improve code organization, data hiding, and logical grouping.
+
+Example:
+class Company:
+    class Employee:
+        def __init__(self, name):
+            self.name = name
+        def show(self):
+            print(self.name)
+
+emp = Company.Employee("Nikhil")
+emp.show()
+
+Key Points:
+Accessed using OuterClass.InnerClass
+Helps represent strong relationships
+Used in complex designs
+
+
+2) Working with gc Module
+===============================
+The gc (Garbage Collection) module manages automatic memory cleanup by removing unused objects.
+Python uses reference counting and cyclic garbage collection.
+
+Common Functions:
+gc.enable() – Enable GC
+gc.disable() – Disable GC
+gc.collect() – Force garbage collection
+
+Example:
+import gc
+
+print(gc.isenabled())   # Check GC status
+gc.disable()
+gc.enable()
+gc.collect()
+
+Why gc module?
+Manage memory efficiently
+Debug memory leaks
+Control performance in large applications
